@@ -14,7 +14,7 @@ async function optionalAuth(req, res, next) {
     const user = await User.findById(payload.sub).select("_id name email");
     if (user) req.user = user;
   } catch {
-    // ignore invalid token for optional auth
+    // ignore invalid token
   }
 
   return next();

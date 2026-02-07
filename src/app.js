@@ -2,6 +2,9 @@ const express = require("express");
 const cors = require("cors");
 const morgan = require("morgan");
 
+require("./models/user");
+require("./models/Post");
+
 const authRoutes = require("./routes/auth.routes");
 const postRoutes = require("./routes/post.routes");
 const errorHandler = require("./middleware/errorHandler");

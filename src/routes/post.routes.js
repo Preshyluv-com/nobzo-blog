@@ -4,6 +4,7 @@ const { z } = require("zod");
 const validate = require("../middleware/validate");
 const { requireAuth } = require("../middleware/auth");
 const { optionalAuth } = require("../middleware/optionalAuth");
+
 const {
   createPost,
   getPosts,
