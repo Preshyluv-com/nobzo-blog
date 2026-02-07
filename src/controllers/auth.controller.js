@@ -2,7 +2,7 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const ApiError = require("../utils/ApiError");
 const asyncHandler = require("../utils/asyncHandler");
-const User = require("../models/user");
+const User = require("../models/User");
 
 function signToken(userId) {
   const secret = process.env.JWT_SECRET;

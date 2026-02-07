@@ -5,6 +5,6 @@ module.exports = function validate(schema) {
       query: req.query,
       params: req.params
     });
-    next();
+    return next();
   };
 };

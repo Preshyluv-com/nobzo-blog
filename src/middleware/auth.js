@@ -1,6 +1,6 @@
 const jwt = require("jsonwebtoken");
 const ApiError = require("../utils/ApiError");
-const User = require("../models/user");
+const User = require("../models/User");
 
 async function requireAuth(req, res, next) {
   const header = req.headers.authorization || "";
